@@ -1,1 +1,5 @@
-spring.application.name=my-project-backend
+spring:
+  security:
+    jwt:
+      key: qwertyuiop
+      expire: 7
