@@ -53,7 +53,7 @@ public class SecurityConfiguration {
                                         Authentication authentication) throws IOException, ServletException {
         httpServletResponse.setContentType("application/json;charset=utf-8");//设置类型为utf-8的格式
         User user = (User) authentication.getPrincipal();  //获取用户登录信息，把返回的对象转换成自己的user类(通常是实现了UserDetails接口的类）。
-        String token = jwtUtils.createJwt(user,1,"小明");
+        String token = jwtUtils.createJwt(user,1,"小明11");
         AuthorizeVO vo = new AuthorizeVO();
         vo.setExpire(jwtUtils.expireTime());
         vo.setRole("");
